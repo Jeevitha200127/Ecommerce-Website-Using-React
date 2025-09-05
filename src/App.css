@@ -1,0 +1,293 @@
+/* General styling for the header container */
+.header {
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Distribute items evenly */
+    align-items: center; /* Vertically align items to the center */
+    padding: 10px 40px; /* Add some padding on the top/bottom and left/right */
+    background-color: #f8f9fa; /* A light background color */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+    font-family: Arial, sans-serif; /* Set a clean font */
+}
+
+/* --- Left Section: Logo --- */
+.left img {
+    border-radius: 50%; /* Makes the image circular */
+    cursor: pointer;
+}
+
+/* --- Center Section: Navigation Links --- */
+.center ul {
+    display: flex; /* Make list items appear in a row */
+    list-style-type: none; /* Remove default bullet points */
+    margin: 0;
+    padding: 0;
+    gap: 30px; /* Space between navigation items */
+}
+
+.center ul li {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease; /* Smooth color transition on hover */
+}
+
+.center ul li:hover {
+    color: #007bff; /* Change color on hover */
+}
+
+/* --- Search Section --- */
+.search {
+    display: flex; /* Align input and button side-by-side */
+    align-items: center;
+}
+
+.search input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px; /* Rounded left corners */
+    outline: none; /* Remove the default outline on focus */
+    font-size: 14px;
+}
+
+.search button {
+    padding: 8px 15px;
+    border: 1px solid #007bff;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 20px 20px 0; /* Rounded right corners */
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.search button:hover {
+    background-color: #0056b3;
+}
+
+
+/* --- Right Section: Sign In & Cart --- */
+.right {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Space between sign in and cart */
+}
+
+.Signin {
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.Signin:hover {
+    color: #007bff;
+}
+
+.Cart button {
+    padding: 8px 20px;
+    background-color: #28a745; /* Green color for cart button */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.Cart button:hover {
+    background-color: #218838;
+}
+
+.banner {
+  width: 100%;
+  height: 900px; /* <--- Change this value for a taller/shorter banner */
+  overflow: hidden;
+    position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Keeps the image covering the area without distortion */
+  display: block;
+}
+
+/* ==== Container Styling ==== */
+.component1-container,
+.womencom-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* ==== Title Styling ==== */
+.component1-container h2,
+.womencom-title {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* ==== Grid Layout for Images ==== */
+.image-grid-container,
+.womencom-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns by default */
+  gap: 20px;
+  justify-content: left;
+  align-items: start;
+}
+
+/* ==== Image Styling ==== */
+.image-grid-container img,
+.womencom-images img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+}
+
+.image-grid-container img:hover,
+.womencom-images img:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* ==== Responsive Breakpoints ==== */
+@media (max-width: 768px) {
+  .image-grid-container,
+  .womencom-images {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 15px;
+  }
+  .image-grid-container img,
+  .womencom-images img {
+    height: 200px;
+    width:300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-grid-container,
+  .womencom-images {
+    grid-template-columns: 1fr; /* Stack images */
+    gap: 10px;
+  }
+  .image-grid-container img,
+  .womencom-images img {
+    height: 180px;
+  }
+  .component1-container,
+  .womencom-container {
+    width: 95%;
+    padding: 15px;
+  }
+  .component1-container h2,
+  .womencom-title {
+    font-size: 1.5em;
+  }
+}
+
+/* ==== Footer Container ==== */
+footer,
+.footer-container {
+  background-color: #232121; /* Dark background */
+  color: #000;           /* White text */
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; /* Makes it responsive */
+  font-family: Arial, sans-serif;
+}
+
+/* Left Section (About us + Info) */
+footer h2,
+.footer-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #f4f4f4;
+}
+
+footer h5,
+.footer-container h5 {
+  margin: 5px 0;
+  font-weight: normal;
+  color: #ccc;
+}
+
+/* Right Section (Newsletter) */
+.right1 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.right1 input {
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  width: 250px;
+  outline: none;
+  font-size: 14px;
+}
+
+.right1 input:focus {
+  border: 2px solid #007bff; /* Highlight on focus */
+}
+
+/* Button Styling */
+.right1 .but {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.right1 .but:hover {
+  background-color: #0056b3;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 768px) {
+  footer,
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .right1 {
+    margin-top: 20px;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+
+  .right1 input {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  .right1 .but {
+    width: 120px;
+  }
+}
+
